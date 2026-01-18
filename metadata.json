@@ -1,0 +1,5 @@
+{
+  "name": "Tower Stack Master – Offline Challenge",
+  "description": "A minimalist 3D tower stacking game built with React and Three.js. Stack blocks precisely as they slide in, manage increasing speeds, and aim for the highest score in this addictive offline challenge.",
+  "requestFramePermissions": []
+}
